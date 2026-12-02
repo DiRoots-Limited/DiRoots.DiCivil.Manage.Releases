@@ -1,8 +1,8 @@
 <!-- SHORT_DESCRIPTION_START -->
-Simplifique a gestão de dados do Civil 3D com ferramentas para editar estilos em tabelas, inspecionar objetos, gerir camadas e estados e transferir normas de levantamento topográfico e camadas de objetos.
- <!-- SHORT_DESCRIPTION_END -->
+Simplifique a gestão de dados do Civil 3D com ferramentas para editar estilos em tabelas, inspecionar objetos, gerir camadas e estados e transferir normas de levantamento topográfico e configurações de camadas de objetos.
+<!-- SHORT_DESCRIPTION_END -->
 O DiCivil Manage inclui 5 ferramentas para o Autodesk Civil 3D, focadas em fluxos de trabalho de gestão de dados.
-Este guia explica o funcionamento de cada ferramenta, com descrições passo a passo e GIFs animados que mostram como as ferramentas funcionam.
+Este guia apresenta instruções passo a passo e GIFs animados para cada ferramenta.
 
 ### Ferramentas incluídas no DiCivil Manage
 - Style Helper
